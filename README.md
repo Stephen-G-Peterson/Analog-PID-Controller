@@ -4,7 +4,6 @@ This project designs a PID controller for a third-order plant, implements it as 
 
 The full write-up is in [Tuned_PID_Controller_Report.pdf](Tuned_PID_Controller_Report.pdf).
 
-Note: the report and files are currently being revised.
 
 ## Plant and Requirements
 
