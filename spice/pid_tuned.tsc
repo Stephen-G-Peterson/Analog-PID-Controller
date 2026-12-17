@@ -1,0 +1,1545 @@
+<TopSpice Schematic Editor>
+<VERSION 10.49a>
+<FORMAT value=90>
+<SYMBOLBLK value=5>
+<SYMBOL text="R">
+<INDEX value=0>
+<TYPE value=2>
+<DESCR text="resistor">
+<PREFX text=R>
+<REGION value4=0,-28,72,26>
+<DRAW value=7>
+<M value2=18,0>
+<Z value=7 value=21 value=-8 value=27 value=8 value=33 value=-8 value=39 value=8 value=45 value=-8 value=51 value=8 value=54 value=0>
+<L value6=0,0,36,-18,1,1>
+<L value6=1,0,36,18,1,1>
+<L value6=11,0,36,36,1,1>
+<L value6=12,0,36,52,1,1>
+<L value6=13,0,36,68,1,1>
+</DRAW>
+<PINSBLK value=2>
+<PIN value6=2,0,0,18,-1,0>
+<PIN value6=4,72,0,54,-1,0>
+</PINSBLK>
+<ROTATE>
+<LINKFILE text="">
+<USED text=R value=0>
+</SYMBOL>
+<SYMBOL text="C">
+<INDEX value=1>
+<TYPE value=2>
+<DESCR text="capacitor">
+<PREFX text=C>
+<REGION value4=0,-32,40,30>
+<DRAW value=9>
+<M value2=16,-12>
+<V value2=16,12>
+<M value2=24,-12>
+<V value2=24,12>
+<L value6=0,0,20,-20,1,1>
+<L value6=1,0,20,22,1,1>
+<L value6=11,0,20,40,1,1>
+<L value6=12,0,20,56,1,1>
+<L value6=13,0,20,72,1,1>
+</DRAW>
+<PINSBLK value=2>
+<PIN value6=2,0,0,16,-1,0>
+<PIN value6=4,40,0,24,-1,0>
+</PINSBLK>
+<ROTATE>
+<LINKFILE text="">
+<USED text=C value=0>
+</SYMBOL>
+<SYMBOL text="0">
+<INDEX value=2>
+<TYPE value=1>
+<DESCR text="ground">
+<PREFX text=0>
+<REGION value4=-16,0,16,28>
+<DRAW value=1>
+<D value6=16,16,0,28,-16,16>
+</DRAW>
+<PINSBLK value=1>
+<PIN value6=1,0,0,16,-1,0>
+</PINSBLK>
+<ROTATE>
+<USED text=0 value=0>
+</SYMBOL>
+<SYMBOL text="XOPAMPF">
+<INDEX value=3>
+<TYPE value=2>
+<DESCR text="op amp function">
+<PREFX text=X>
+<REGION value4=0,-48,80,48>
+<DRAW value=12>
+<D value6=16,-32,16,32,64,0>
+<M value2=20,-16>
+<V value2=26,-16>
+<M value2=23,-13>
+<V value2=23,-19>
+<M value2=20,16>
+<V value2=26,16>
+<L value6=0,0,40,-48,0,2>
+<L value6=1,0,40,28,0,2>
+<L value6=11,0,40,46,0,2>
+<L value6=12,0,44,62,0,2>
+<L value6=13,0,44,78,0,2>
+</DRAW>
+<PINSBLK value=3>
+<PIN value6=2,0,-16,16,-1,0>
+<PIN value6=2,0,16,16,-1,0>
+<PIN value6=4,80,0,64,-1,0>
+</PINSBLK>
+<ROTATE>
+<LINKFILE text="">
+<USED text=XOPAMPF value=0>
+</SYMBOL>
+<SYMBOL text="V">
+<INDEX value=4>
+<TYPE value=2>
+<DESCR text="voltage source">
+<PREFX text=V>
+<REGION value4=-16,0,64,64>
+<DRAW value=10>
+<C value3=0,32,16>
+<M value2=-4,24>
+<V value2=4,24>
+<M value2=0,20>
+<V value2=0,28>
+<L value6=0,0,20,4,0,2>
+<L value6=1,0,20,20,0,2>
+<L value6=11,0,20,36,0,2>
+<L value6=12,0,20,52,0,2>
+<L value6=13,0,20,68,0,2>
+</DRAW>
+<PINSBLK value=2>
+<PIN value6=1,0,0,16,-1,0>
+<PIN value6=3,0,64,48,-1,0>
+</PINSBLK>
+<ROTATE>
+<LINKFILE text="">
+<USED text=V value=0>
+</SYMBOL>
+</SYMBOLBLK>
+<SHEETSBLK>
+<SHEETLIST value=1>
+<INFO>
+<FIRSTNODE value=1>
+<LASTNODE value=18>
+</INFO>
+</SHEETLIST>
+<SHEET>
+<TITLEBLK>
+<SHEET text="Page: 1 of 1">
+<NUMBER text="No:">
+<REV text="Rev: 50">
+<DRAWNBY text="Drawn by:">
+<CREATED text="Created: 17-Sep-2026">
+<REVISED text="16-Dec-2026 22:04">
+<SIZE text="Size: A">
+<FILE text="File: C:\Users\user\Documents\GitHub\Analog PID Controller\spice\pid_tuned.tsc">
+</TITLEBLK>
+<WINDOW value2=0 0>
+<CURSOR value2=800 504>
+<NODE1ST value=1>
+<ZOOM value=4>
+<BORDER value=1>
+<GRID value=1>
+<TITLE value=1>
+<SIZE value=0>
+<SCALE value=1>
+<NODENAME value=0>
+<SUBCKTSBLK value=1>
+<SUBCKT>
+<INDEX value=0>
+<REGION value4=0,0,0,0>
+<MAXNODE value=72>
+<NODECOUNT value=22>
+</SUBCKT>
+</SUBCKTSBLK>
+<LABELSBLK value=4>
+<LABEL>
+<INDEX value=0>
+<NAME text=Plant_Input>
+<LENGTH value=124>
+<POS value2=88,664>
+<SCKT value=0>
+</LABEL>
+<LABEL>
+<INDEX value=1>
+<NAME text=Plant_Output>
+<LENGTH value=89>
+<POS value2=976,712>
+<SCKT value=0>
+</LABEL>
+<LABEL>
+<INDEX value=2>
+<NAME text=Plant_Output>
+<LENGTH value=84>
+<POS value2=456,416>
+<SCKT value=0>
+</LABEL>
+<LABEL>
+<INDEX value=3>
+<NAME text=Plant_Input>
+<LENGTH value=73>
+<POS value2=1456,176>
+<SCKT value=0>
+</LABEL>
+</LABELSBLK>
+<PARTSBLK value=41>
+<PART>
+<REF text=R1>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=168,680>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<PARTPIN value=0>
+<LABELIDX value=0>
+</PARTPIN>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=C1>
+<VALUE text="3.33u">
+<ETYPE text=C>
+<REGION value4=-32,-40,30,0>
+<POS value2=256,744>
+<NROT value=1>
+<XFM value2=0,1>
+<RCLFLAG value=1>
+<SYMBOL value=1>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=C2>
+<VALUE text="2u">
+<ETYPE text=C>
+<REGION value4=-32,-40,30,0>
+<POS value2=520,768>
+<NROT value=1>
+<XFM value2=0,1>
+<RCLFLAG value=1>
+<SYMBOL value=1>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=C3>
+<VALUE text="1.25u">
+<ETYPE text=C>
+<REGION value4=-32,-40,30,0>
+<POS value2=808,776>
+<NROT value=1>
+<XFM value2=0,1>
+<RCLFLAG value=1>
+<SYMBOL value=1>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=256,744>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=520,768>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=808,776>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R2>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=432,696>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R3>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=712,712>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X3>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=888,728>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X2>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=600,712>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X1>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=320,696>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X4>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=320,264>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X5>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=720,344>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=Vin>
+<VALUE text="PWL ">
+<ETYPE text=V>
+<PAR value2=0 1>
+<TEXTLINE>
+0,0 10u,1 
+</TEXTLINE>
+<REGION value4=-16,0,64,64>
+<POS value2=96,368>
+<RCLFLAG value=0>
+<NOPTS value=32>
+<OPTION value=3>
+<IVAL value=0>
+<DVAL fvalue=0>
+<NAME text="1">
+</OPTION>
+<OPTION value=4>
+<IVAL value=0>
+<DVAL fvalue=0>
+<NAME text=" 0">
+</OPTION>
+<OPTION value=5>
+<IVAL value=4>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=8>
+<IVAL value=20>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=9>
+<IVAL value=20>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=20>
+<IVAL value=4>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=21>
+<IVAL value=1>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=22>
+<IVAL value=5>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=28>
+<IVAL value=2>
+<DVAL fvalue=0>
+</OPTION>
+<OPTION value=29>
+<IVAL value=0>
+<DVAL fvalue=0>
+<NAME text="0,0">
+</OPTION>
+<OPTION value=30>
+<IVAL value=0>
+<DVAL fvalue=0>
+<NAME text="10u,1">
+</OPTION>
+<SYMBOL value=4>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R4>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=192,368>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R5>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=376,368>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R6>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=552,264>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R7>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=544,440>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R8>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=760,440>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=272,248>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=680,336>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=96,432>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X6>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=1320,192>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R9>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=1360,288>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=1280,184>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X7>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=1040,104>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R10>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=936,208>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R11>
+<VALUE text="56.215k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=1072,208>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R12>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=1168,104>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=992,88>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X8>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=1040,288>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R14>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=1072,392>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R15>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=1168,288>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=992,272>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=X9>
+<VALUE text="OPAMPF">
+<ETYPE text=X>
+<REGION value4=0,-48,80,48>
+<POS value2=1040,480>
+<RCLFLAG value=0>
+<SYMBOL value=3>
+<NPIN value=3>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R16>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=936,584>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=R18>
+<VALUE text="10k">
+<ETYPE text=R>
+<REGION value4=0,-28,72,26>
+<POS value2=1168,480>
+<RCLFLAG value=1>
+<SYMBOL value=0>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=01>
+<REGION value4=-16,0,16,28>
+<POS value2=992,464>
+<RCLFLAG value=0>
+<SYMBOL value=2>
+<NPIN value=1>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=C4>
+<VALUE text="20.18u">
+<ETYPE text=C>
+<REGION value4=0,-32,40,30>
+<POS value2=936,392>
+<RCLFLAG value=1>
+<SYMBOL value=1>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+<PART>
+<REF text=C5>
+<VALUE text="1.059u">
+<ETYPE text=C>
+<REGION value4=0,-32,40,30>
+<POS value2=1072,584>
+<RCLFLAG value=1>
+<SYMBOL value=1>
+<NPIN value=2>
+<SCKT value=0>
+</PART>
+</PARTSBLK>
+<WIRESBLK value=81>
+<WIRE>
+<DIR value=1>
+<POS value2=240,680>
+<END value2=256,680>
+<LENGTH value2=16,0>
+<NODE value=1>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=504,696>
+<END value2=520,696>
+<LENGTH value2=16,0>
+<NODE value=2>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=680,712>
+<END value2=696,712>
+<LENGTH value2=16,0>
+<NODE value=3>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=784,712>
+<END value2=808,712>
+<LENGTH value2=24,0>
+<NODE value=4>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=968,728>
+<END value2=992,728>
+<LENGTH value2=24,0>
+<NODE value=5>
+<LABEL value=1>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=256,680>
+<END value2=256,704>
+<LENGTH value2=0,24>
+<NODE value=1>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=520,696>
+<END value2=520,728>
+<LENGTH value2=0,32>
+<NODE value=2>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=520,696>
+<END value2=600,696>
+<LENGTH value2=80,0>
+<NODE value=2>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=520,728>
+<END value2=520,736>
+<LENGTH value2=0,8>
+<NODE value=2>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=808,712>
+<END value2=808,736>
+<LENGTH value2=0,24>
+<NODE value=4>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=808,712>
+<END value2=888,712>
+<LENGTH value2=80,0>
+<NODE value=4>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=416,696>
+<END value2=416,744>
+<LENGTH value2=0,48>
+<NODE value=6>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=416,696>
+<END value2=432,696>
+<LENGTH value2=16,0>
+<NODE value=6>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=696,712>
+<END value2=712,712>
+<LENGTH value2=16,0>
+<NODE value=3>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=992,728>
+<END value2=992,776>
+<LENGTH value2=0,48>
+<NODE value=5>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=888,776>
+<END value2=992,776>
+<LENGTH value2=104,0>
+<NODE value=5>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=888,744>
+<END value2=888,776>
+<LENGTH value2=0,32>
+<NODE value=5>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=256,680>
+<END value2=320,680>
+<LENGTH value2=64,0>
+<NODE value=1>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=320,744>
+<END value2=416,744>
+<LENGTH value2=96,0>
+<NODE value=6>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=320,712>
+<END value2=320,744>
+<LENGTH value2=0,32>
+<NODE value=6>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=400,696>
+<END value2=416,696>
+<LENGTH value2=16,0>
+<NODE value=6>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=600,728>
+<END value2=600,760>
+<LENGTH value2=0,32>
+<NODE value=3>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=696,712>
+<END value2=696,760>
+<LENGTH value2=0,48>
+<NODE value=3>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=600,760>
+<END value2=696,760>
+<LENGTH value2=96,0>
+<NODE value=3>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=96,680>
+<END value2=168,680>
+<LENGTH value2=72,0>
+<NODE value=7>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=992,728>
+<END value2=1080,728>
+<LENGTH value2=88,0>
+<NODE value=5>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=800,344>
+<END value2=832,344>
+<LENGTH value2=32,0>
+<NODE value=8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=832,344>
+<END value2=832,440>
+<LENGTH value2=0,96>
+<NODE value=8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=832,344>
+<END value2=936,344>
+<LENGTH value2=104,0>
+<NODE value=8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=680,328>
+<END value2=720,328>
+<LENGTH value2=40,0>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=680,328>
+<END value2=680,336>
+<LENGTH value2=0,8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=272,248>
+<END value2=320,248>
+<LENGTH value2=48,0>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=264,368>
+<END value2=320,368>
+<LENGTH value2=56,0>
+<NODE value=9>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=320,280>
+<END value2=320,368>
+<LENGTH value2=0,88>
+<NODE value=9>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=320,368>
+<END value2=376,368>
+<LENGTH value2=56,0>
+<NODE value=9>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=400,264>
+<END value2=488,264>
+<LENGTH value2=88,0>
+<NODE value=10>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=448,368>
+<END value2=488,368>
+<LENGTH value2=40,0>
+<NODE value=10>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=488,264>
+<END value2=488,368>
+<LENGTH value2=0,104>
+<NODE value=10>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=488,264>
+<END value2=552,264>
+<LENGTH value2=64,0>
+<NODE value=10>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=624,264>
+<END value2=624,440>
+<LENGTH value2=0,176>
+<NODE value=11>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=616,440>
+<END value2=624,440>
+<LENGTH value2=8,0>
+<NODE value=11>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=624,440>
+<END value2=720,440>
+<LENGTH value2=96,0>
+<NODE value=11>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=720,360>
+<END value2=720,440>
+<LENGTH value2=0,80>
+<NODE value=11>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=720,440>
+<END value2=760,440>
+<LENGTH value2=40,0>
+<NODE value=11>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=96,368>
+<END value2=192,368>
+<LENGTH value2=96,0>
+<NODE value=12>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=472,440>
+<END value2=544,440>
+<LENGTH value2=72,0>
+<NODE value=13>
+<LABEL value=2>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1400,192>
+<END value2=1432,192>
+<LENGTH value2=32,0>
+<NODE value=14>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1432,192>
+<END value2=1432,288>
+<LENGTH value2=0,96>
+<NODE value=14>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1432,192>
+<END value2=1504,192>
+<LENGTH value2=72,0>
+<NODE value=14>
+<LABEL value=3>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1280,176>
+<END value2=1320,176>
+<LENGTH value2=40,0>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1280,176>
+<END value2=1280,184>
+<LENGTH value2=0,8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1320,208>
+<END value2=1320,288>
+<LENGTH value2=0,80>
+<NODE value=15>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1320,288>
+<END value2=1360,288>
+<LENGTH value2=40,0>
+<NODE value=15>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=992,88>
+<END value2=1040,88>
+<LENGTH value2=48,0>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1040,120>
+<END value2=1040,208>
+<LENGTH value2=0,88>
+<NODE value=16>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1040,208>
+<END value2=1072,208>
+<LENGTH value2=32,0>
+<NODE value=16>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1120,104>
+<END value2=1144,104>
+<LENGTH value2=24,0>
+<NODE value=17>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1144,104>
+<END value2=1144,208>
+<LENGTH value2=0,104>
+<NODE value=17>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1144,104>
+<END value2=1168,104>
+<LENGTH value2=24,0>
+<NODE value=17>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1008,208>
+<END value2=1040,208>
+<LENGTH value2=32,0>
+<NODE value=16>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=992,272>
+<END value2=1040,272>
+<LENGTH value2=48,0>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1040,304>
+<END value2=1040,392>
+<LENGTH value2=0,88>
+<NODE value=18>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1040,392>
+<END value2=1072,392>
+<LENGTH value2=32,0>
+<NODE value=18>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1120,288>
+<END value2=1144,288>
+<LENGTH value2=24,0>
+<NODE value=19>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1144,288>
+<END value2=1144,392>
+<LENGTH value2=0,104>
+<NODE value=19>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1144,288>
+<END value2=1168,288>
+<LENGTH value2=24,0>
+<NODE value=19>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=976,392>
+<END value2=1040,392>
+<LENGTH value2=64,0>
+<NODE value=18>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=992,464>
+<END value2=1040,464>
+<LENGTH value2=48,0>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1040,496>
+<END value2=1040,584>
+<LENGTH value2=0,88>
+<NODE value=20>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1040,584>
+<END value2=1072,584>
+<LENGTH value2=32,0>
+<NODE value=20>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1120,480>
+<END value2=1144,480>
+<LENGTH value2=24,0>
+<NODE value=21>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1144,480>
+<END value2=1144,584>
+<LENGTH value2=0,104>
+<NODE value=21>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1144,480>
+<END value2=1168,480>
+<LENGTH value2=24,0>
+<NODE value=21>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1008,584>
+<END value2=1040,584>
+<LENGTH value2=32,0>
+<NODE value=20>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=936,208>
+<END value2=936,344>
+<LENGTH value2=0,136>
+<NODE value=8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=936,344>
+<END value2=936,392>
+<LENGTH value2=0,48>
+<NODE value=8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1240,104>
+<END value2=1240,288>
+<LENGTH value2=0,184>
+<NODE value=15>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=1240,288>
+<END value2=1240,480>
+<LENGTH value2=0,192>
+<NODE value=15>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1240,288>
+<END value2=1320,288>
+<LENGTH value2=80,0>
+<NODE value=15>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=2>
+<POS value2=936,392>
+<END value2=936,584>
+<LENGTH value2=0,192>
+<NODE value=8>
+<SCKT value=0>
+</WIRE>
+<WIRE>
+<DIR value=1>
+<POS value2=1112,584>
+<END value2=1144,584>
+<LENGTH value2=32,0>
+<NODE value=21>
+<SCKT value=0>
+</WIRE>
+</WIRESBLK>
+<DOTSBLK value=24>
+<DOT>
+<POS value2=256,680>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=520,696>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=520,728>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=808,712>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=416,696>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=696,712>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=992,728>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=832,344>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=320,368>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=488,264>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=624,440>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=720,440>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1432,192>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1040,208>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1144,104>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1040,392>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1144,288>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1040,584>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1144,480>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=936,344>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1240,288>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1320,288>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=936,392>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+<DOT>
+<POS value2=1144,584>
+<AREA value4=-3,-3,3,3>
+<SCKT value=0>
+</DOT>
+</DOTSBLK>
+</SHEET>
+</SHEETSBLK>
+<SIMULATION>
+<ANALYSISSETUP>
+<STATUS value=1>
+<OPSETUP>
+<STATUS value=0>
+</OPSETUP>
+<DCSETUP>
+<STATUS value=0>
+<VALUE10 fvalue=0>
+<VALUE11 fvalue=0>
+<VALUE12 fvalue=0>
+<VALUE20 fvalue=0>
+<VALUE21 fvalue=0>
+<VALUE22 fvalue=0>
+</DCSETUP>
+<TRANSETUP>
+<STATUS value=1>
+<VALUE0 fvalue=1e-05>
+<VALUE1 fvalue=0.5>
+<VALUE2 fvalue=1e-05>
+</TRANSETUP>
+<ACSETUP>
+<STATUS value=0>
+<FVALUE0 fvalue=0.1>
+<FVALUE1 fvalue=100000>
+</ACSETUP>
+<TEMPSETUP>
+<STATUS value=0>
+</TEMPSETUP>
+<STEPSETUP>
+<STATUS value=0>
+<VSWEEP0 fvalue=0>
+<VSWEEP1 fvalue=0>
+<VSWEEP2 fvalue=0>
+<STATUS2 value=-1>
+</STEPSETUP>
+<MCSETUP>
+<STATUS value=0>
+</MCSETUP>
+<FRASETUP>
+<STATUS value=0>
+</FRASETUP>
+</ANALYSISSETUP>
+<DATAOUTSETUP>
+<SAVESETUP>
+<STATUS value=1>
+</SAVESETUP>
+<PRINTSETUP value=0>
+<STATUS value=0>
+</PRINTSETUP>
+<PRINTSETUP value=1>
+<STATUS value=0>
+<ANLYS value=1>
+</PRINTSETUP>
+<PRINTSETUP value=2>
+<STATUS value=0>
+<ANLYS value=2>
+</PRINTSETUP>
+<PRINTSETUP value=3>
+<STATUS value=0>
+<ANLYS value=3>
+<PRINTVARLIST>
+<SIMSETVARLIST value=2>
+INOISE
+ONOISE
+</SIMSETVARLIST>
+</PRINTSETUP>
+<PRINTSETUP value=4>
+<STATUS value=0>
+<ANLYS value=4>
+<PRINTVARLIST>
+<SIMSETVARLIST value=5>
+HD2
+HD3
+SIM2
+DIM2
+DIM3
+</SIMSETVARLIST>
+</PRINTSETUP>
+<PRINTSTATUS value=0>
+</DATAOUTSETUP>
+<AUTOPLOTSETUP>
+<STATUS value=1>
+</AUTOPLOTSETUP>
+<ALTERSETUP>
+<STATUS value=0>
+</ALTERSETUP>
+<POSTSETUP>
+<STATUS value=0>
+</POSTSETUP>
+</SIMULATION>
+<END>

@@ -1,0 +1,47 @@
+
+
+#REVISION: Rev: 50
+*#SYSINFO: Win 10.0.19045  AMD Ryzen 5 3600 6-Core Processor              
+
+R1 Plant_Input 1  10k  
+C1 0 1  3.33u  
+C2 0 2  2u  
+C3 0 3  1.25u  
+R2 4 2  10k  
+R3 5 3  10k  
+X3 3 Plant_Output Plant_Output  OPAMPF  
+X2 2 5 5  OPAMPF  
+X1 1 4 4  OPAMPF  
+X4 0 6 7  OPAMPF  
+X5 0 8 9  OPAMPF  
+Vin 10 0 PWL 
++ 0,0
++ 10u,1
+R4 10 6  10k  
+R5 6 7  10k  
+R6 7 8  10k  
+R7 Plant_Output 8  10k  
+R8 8 9  10k  
+X6 0 11 Plant_Input  OPAMPF  
+R9 11 Plant_Input  10k  
+X7 0 12 13  OPAMPF  
+R10 9 12  10k  
+R11 12 13  56.215k  
+R12 13 11  10k  
+X8 0 14 15  OPAMPF  
+R14 14 15  10k  
+R15 15 11  10k  
+X9 0 16 17  OPAMPF  
+R16 9 16  10k  
+R18 17 11  10k  
+C4 9 14  20.18u  
+C5 16 17  1.059u  
+
+* TopSpice Schematic 10.49a  Simulation Setup Commands
+.TRAN 1E-05 0.5 0 1E-05
+.SAVE NOSUBCKT
+
+.OPTION SAVEOPB
+
+
+.END
